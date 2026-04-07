@@ -1,0 +1,138 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - button [ref=e5]:
+        - img [ref=e7]
+      - button "File" [ref=e9]
+      - button "View" [ref=e10]
+      - button "Tools" [ref=e11]
+      - button "Packages" [ref=e12]
+      - button "Help" [ref=e13]
+    - generic "C:\\Users\\its\\my-video" [ref=e14]:
+      - text: my-video
+      - button "Open in VS Code" [ref=e15]:
+        - img [ref=e16]
+    - generic [ref=e18]:
+      - button [ref=e19]:
+        - generic "Toggle Left Sidebar (Ctrl+B)" [ref=e20]
+      - button [ref=e22]:
+        - generic "Toggle Right Sidebar (Ctrl+J)" [ref=e23]
+  - generic [ref=e25]:
+    - generic [ref=e27]:
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - img
+          - img
+        - generic [ref=e41]:
+          - generic [ref=e42]: S&P 500 +1.24% · AAPL +0.87% · BTC +3.42% · TSLA +2.18% · NVDA +4.56% · META +1.89% · AMD +2.34% · AMZN +1.67% · GOOGL +0.95% ·
+          - generic [ref=e43]: S&P 500 +1.24% · AAPL +0.87% · BTC +3.42% · TSLA +2.18% · NVDA +4.56% · META +1.89% · AMD +2.34% · AMZN +1.67% · GOOGL +0.95% ·
+          - generic [ref=e44]: S&P 500 +1.24% · AAPL +0.87% · BTC +3.42% · TSLA +2.18% · NVDA +4.56% · META +1.89% · AMD +2.34% · AMZN +1.67% · GOOGL +0.95% ·
+        - generic [ref=e46]:
+          - generic:
+            - img
+          - generic [ref=e47]:
+            - generic [ref=e48]:
+              - generic [ref=e49]: מ
+              - generic [ref=e50]: ו
+              - generic [ref=e51]: כ
+              - generic [ref=e52]: נ
+              - generic [ref=e53]: י
+              - generic [ref=e54]: ם
+              - generic [ref=e56]: ל
+              - generic [ref=e57]: ה
+              - generic [ref=e58]: ו
+              - generic [ref=e59]: ב
+              - generic [ref=e60]: י
+              - generic [ref=e61]: ל
+            - generic [ref=e62]:
+              - generic [ref=e63]: ב
+              - generic [ref=e64]: ש
+              - generic [ref=e65]: ו
+              - generic [ref=e66]: ק
+              - generic [ref=e68]: ה
+              - generic [ref=e69]: ה
+              - generic [ref=e70]: ו
+              - generic [ref=e71]: ן
+              - generic [ref=e72]: "?"
+          - generic [ref=e73]: ניתוחים · קהילה · ערך · smartview_il
+      - generic [ref=e74]:
+        - generic [ref=e76]:
+          - button "Zoom out timeline" [disabled] [ref=e77]:
+            - img [ref=e78]
+          - slider "Timeline zoom (1x)" [ref=e80]: "1"
+          - button "Zoom in timeline" [ref=e81]:
+            - img [ref=e82]
+        - generic "Preview Size" [ref=e84]:
+          - button "Fit" [ref=e85]:
+            - generic "Fit" [ref=e86]
+            - img [ref=e87]
+        - generic "Change the playback rate" [ref=e89]:
+          - button "1x" [ref=e90]:
+            - generic "1x" [ref=e91]
+            - img [ref=e92]
+        - button "Jump to beginning" [disabled] [ref=e94]:
+          - img [ref=e95]
+        - button "Step back one frame" [disabled] [ref=e97]:
+          - img [ref=e98]
+        - button "Play" [ref=e100]:
+          - img [ref=e101]
+        - button "Step forward one frame" [ref=e103]:
+          - img [ref=e104]
+        - button "Loop video" [ref=e106]:
+          - img [ref=e107]
+        - button "Mute video" [ref=e109]:
+          - img [ref=e110]
+        - button "Mark In (I) - right click to clear" [disabled] [ref=e112]:
+          - img [ref=e113]
+        - button "Mark Out (O) - right click to clear" [ref=e115]:
+          - img [ref=e116]
+        - button "Show transparency as checkerboard (T)" [ref=e118]:
+          - img [ref=e119]
+        - button "Enter fullscreen preview (F)" [ref=e121]:
+          - img [ref=e122]
+        - generic "Export the current composition (R)" [ref=e125] [cursor=pointer]:
+          - button "Render" [ref=e126]:
+            - generic [ref=e127]:
+              - img [ref=e128]
+              - generic [ref=e130]: Render
+    - generic [ref=e135]:
+      - generic [ref=e137]:
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - img
+          - generic "<Sequence>" [ref=e142]
+        - generic [ref=e144]:
+          - generic [ref=e145]:
+            - img
+          - generic "Gemini_Generated_Image_un4bnaun4bnaun4b-removebg-preview.png" [ref=e146]
+        - generic [ref=e148]:
+          - generic [ref=e149]:
+            - img
+          - generic "<Sequence>" [ref=e150]
+        - generic [ref=e152]:
+          - generic [ref=e153]:
+            - img
+          - generic "<Sequence>" [ref=e154]
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - img
+          - generic "<Sequence>" [ref=e158]
+      - generic [ref=e160]:
+        - generic [ref=e161]: 00:00.00
+        - button "0" [ref=e162]
+      - generic [ref=e166]:
+        - generic [ref=e168]:
+          - generic [ref=e174]: "0"
+          - generic "Gemini_Generated_Image_un4bnaun4bnaun4b-removebg-preview.png" [ref=e177]
+        - generic:
+          - generic:
+            - generic: 00:03.00
+          - generic:
+            - generic: 00:06.00
+          - generic:
+            - generic: 00:09.00
+          - generic:
+            - generic: 00:12.00
+        - generic:
+          - generic:
+            - img
